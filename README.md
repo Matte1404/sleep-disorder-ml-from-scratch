@@ -32,4 +32,4 @@ See [`Report.pdf`](./Report.pdf) for full analysis, results and visualizations.
 
 ## Authors
 - Matteo Onofri — [GitHub](https://github.com/Matte1404)
-- Bryan Alejandro Amaya Pérez
+- Bryan Alejandro Amaya Pérez — [LinkedIn](https://www.linkedin.com/in/bryan-amaya/)
